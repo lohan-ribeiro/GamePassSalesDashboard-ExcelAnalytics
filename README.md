@@ -9,19 +9,19 @@ criar um dashboard de vendas, com foco na organização e visualização de dado
 
 #### 1- Monitorar o crescimento das assinaturas do Game Pass
 
-**-KR1:** Acompanhar o **número total** de assinaturas do **Game Pass**.
+**KR1:** Acompanhar o **número total** de assinaturas do **Game Pass**.
   
-**-KR2:** **Medir o volume** de assinaturas que incluem **Game Pass + EA Play**.
+**KR2:** **Medir o volume** de assinaturas que incluem **Game Pass + EA Play**.
   
-**-KR3:** **Medir o volume** de assinaturas que incluem **Game Pass + Minecraft Pass**.
+**KR3:** **Medir o volume** de assinaturas que incluem **Game Pass + Minecraft Pass**.
 
 #### 2- Entender a distribuição dos tipos de assinaturas
 
-**-KR1:** Identificar qual tipo de assinatura (mensal, anual ou trimestral) representa o maior volume.
+**KR1:** Identificar qual tipo de assinatura (mensal, anual ou trimestral) representa o maior volume.
 
-**-KR2:** Mensurar a tendência de crescimento de cada periodicidade.
+**KR2:** Mensurar a tendência de crescimento de cada periodicidade.
 
-**-KR3:** Avaliar preferências de periodicidade entre usuários que adquiriram passes adicionais.
+**KR3:** Avaliar preferências de periodicidade entre usuários que adquiriram passes adicionais.
 
 ## 🔸 KPI - *Key Performance Indicators* (Indicadores Chaves de desempenho)
 
@@ -108,8 +108,8 @@ A aba Dashboard apresenta o painel visual.
   
 #### Para editar ou explorar os dados:
   
-- Vá até a aba **Base**
+- Vá até a aba **Base**;
     
-- Ajuste ou adicione novos registros
+- Ajuste ou adicione novos registros;
     
-- Atualize as tabelas dinâmicas pelo menu **Dados > Atualizar Tudo**
+- Atualize as tabelas dinâmicas pelo menu **Dados > Atualizar Tudo**.
